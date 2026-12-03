@@ -23,6 +23,10 @@ Here is what we're deploying: a single agentgateway `v1.8.1` binary with one HTT
 
 The group is `X25519MLKEM768`, the hybrid of classical X25519 and ML-KEM-768 (FIPS 203). It is specified in [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024) (August 2026), "Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS", and IANA lists it as TLS supported group `4588` (`0x11EC`). The point of a hybrid is harvest-now-decrypt-later protection: a recorded session stays safe unless an attacker breaks both X25519 and ML-KEM.
 
+Given the NSA's latest advisory, [*Immediate Actions to Push Toward Post-Quantum*](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) (PP-26-4956, December 2026, Version 1.0), this is a good week to check what your gateways actually negotiate. The advisory, written for National Security Systems (NSS) owners, operators, and vendors, tells organizations to inventory where cryptography is used and to "Move TLS services to TLS 1.3 with approved crypto profiles," enabling post-quantum settings where they are available. If a hybrid key exchange is needed, it says to configure it according to RFC 10024. A [December 2 press release](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) accompanies the advisory and tells organizations to prioritize implementation of Commercial National Security Algorithm Suite 2.0 (CNSA 2.0).
+
+That is the motivation for this lab, not a compliance claim. The advisory's appendix, and NSA's [CNSA 2.0 FAQ](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF) (October 2026, Version 2.2), require ML-KEM-1024 for key establishment on NSS, at all classification levels. RFC 10024 defines three hybrids; only `SecP384r1MLKEM1024` uses ML-KEM-1024. agentgateway `v1.8.1` negotiates `X25519MLKEM768` — X25519 plus ML-KEM-768 — which is what browsers and OpenSSL 3.5 already offer first. That is useful general-purpose protection against harvest-now-decrypt-later collection. It is not a CNSA 2.0 configuration. The FAQ also says NSA will not require hybrid products for security purposes on NSS; the advisory does not change the FAQ's NSS dates: CNSA 2.0 in new acquisitions from 1 January 2027, equipment that cannot support it phased out by 31 December 2030 unless granted an exception, and CNSA 2.0 mandated for use by 31 December 2031.
+
 **Short answer:**
 
 - **Listener (clients → agentgateway):** yes, on by default in `v1.8.1`. If the client offers `X25519MLKEM768`, TLS 1.3 negotiates it. There is nothing to enable.
@@ -233,6 +237,7 @@ With `keyExchangeGroups: [X25519]` the gateway offers no hybrid at all and the h
 - I tested with `aws-lc-rs` on x86-64 Linux. I did not test the SymCrypt backend, which has no ML-KEM, or a FIPS build.
 - This post uses the standalone config. I did not test the Kubernetes (Gateway API / `AgentgatewayPolicy`) path.
 - I did not test against a public PQC endpoint or a rustls-based upstream.
+- This is not a CNSA 2.0 configuration. agentgateway `v1.8.1` offers `X25519`, `P-256`, `P-384`, and `X25519_MLKEM768`. It does not offer ML-KEM-1024 or `SecP384r1MLKEM1024`.
 
 ## Pull it together
 
@@ -240,6 +245,8 @@ If your goal is "post-quantum for clients hitting the gateway", `v1.8.1` already
 
 ## References
 
+- NSA, [*Immediate Actions to Push Toward Post-Quantum*](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF) (PP-26-4956, December 2026, Version 1.0), and the [December 2, 2026 press release](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- NSA, [CNSA 2.0 and Quantum Computing FAQ](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF) (PP-26-3194, October 2026, Version 2.2)
 - [RFC 10024](https://www.rfc-editor.org/rfc/rfc10024): PQ/T hybrid key agreement for TLS (`X25519MLKEM768`, `SecP256r1MLKEM768`, `SecP384r1MLKEM1024`)
 - agentgateway [#1725](https://github.com/agentgateway/agentgateway/pull/1725) (add support for post-quantum crypto), [#4670](https://github.com/agentgateway/agentgateway/pull/4670) (prefer X25519MLKEM768 by default for backend connections), [#3130](https://github.com/agentgateway/agentgateway/issues/3130) (ML-KEM for the SymCrypt backend)
 - [agentgateway.dev](https://agentgateway.dev)
