@@ -68,7 +68,7 @@ The docs pages this lesson follows: [Architecture](https://agentgateway.dev/docs
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [1.3 Why it's built in Rust](/articles/2026-12-15-learn-agentgateway-1-3-why-its-built-in-rust/) · [video](https://youtu.be/cd_Nv9CFF4E)
-- Next: 1.5 Four kinds of traffic
+- Next: [1.5 Four kinds of traffic](/articles/2026-12-15-learn-agentgateway-1-5-four-kinds-of-traffic/)
 - Architecture: [Architecture](https://agentgateway.dev/docs/standalone/latest/documentation/about/architecture/)
 - Database: [Database](https://agentgateway.dev/docs/standalone/latest/documentation/setup/database/)
 - Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
