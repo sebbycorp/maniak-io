@@ -1,6 +1,6 @@
 ---
 title: "Learn agentgateway: the full course"
-date: 2026-12-15T00:07:00Z
+date: 2026-12-15T00:08:00Z
 draft: false
 description: "Index for the learn agentgateway course: 40 lessons on the open-source gateway for LLM, MCP, and A2A traffic, the YouTube playlist, and the lab files."
 categories:
@@ -68,7 +68,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 | 1.1 Why AI traffic needs its own gateway | [watch](https://youtu.be/S-WfiZ6jG0M) | [notes](/articles/2026-12-15-learn-agentgateway-1-1-why-ai-traffic-needs-its-own-gateway/) | no lab |
 | 1.2 What agentgateway solves | [watch](https://youtu.be/whdHDhrr9MM) | [notes](/articles/2026-12-15-learn-agentgateway-1-2-what-agentgateway-solves/) | no lab |
 | 1.3 Why it's built in Rust | [watch](https://youtu.be/cd_Nv9CFF4E) | [notes](/articles/2026-12-15-learn-agentgateway-1-3-why-its-built-in-rust/) | no lab |
-| 1.4 Architecture tour | coming soon | coming soon | no lab |
+| 1.4 Architecture tour | [watch](https://youtu.be/9RgMljHcRAA) | [notes](/articles/2026-12-15-learn-agentgateway-1-4-architecture-tour/) | no lab |
 | 1.5 Four kinds of traffic | coming soon | coming soon | no lab |
 
 ### Module 2 · Install and first run
