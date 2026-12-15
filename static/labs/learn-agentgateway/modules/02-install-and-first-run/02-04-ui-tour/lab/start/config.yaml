@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+gateways:
+  default:
+    port: 4000
+routes:
+- name: echo
+  backends:
+  - host: 127.0.0.1:8000

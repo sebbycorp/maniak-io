@@ -1,0 +1,10 @@
+# Kind cluster for the module 14 labs. k8s.sh substitutes KIND_NODE_IMAGE from
+# versions.env before create. nftables kube-proxy programs Services without the
+# iptables statistic match, which some kernels do not ship.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+networking:
+  kubeProxyMode: nftables
+nodes:
+- role: control-plane
+  image: KIND_NODE_IMAGE

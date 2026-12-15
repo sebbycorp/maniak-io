@@ -1,0 +1,159 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+config:
+  database:
+    url: sqlite://./data/agw.db
+gateways:
+  default:
+    port: 4000
+ui:
+  gateways: default
+routes:
+- name: echo
+  matches:
+  - path:
+      pathPrefix: /echo
+  backends:
+  - host: 127.0.0.1:8000
+llm:
+  policies:
+    guardrails:
+      streaming: Enabled
+      request:
+      - regex:
+          action: reject
+          rules:
+          - pattern: "(?i)(api[_-]?key|password|secret)\\s*[=:]\\s*\\S+"
+          - pattern: "sk-[A-Za-z0-9_-]{16,}"
+        rejection:
+          status: 400
+          headers:
+            set:
+              content-type: application/json
+          body: '{"error":{"message":"Request contains a credential","code":"credentials_detected"}}'
+      - regex:
+          action: mask
+          rules:
+          - builtin: email
+          - builtin: creditCard
+      - regex:
+          action: audit
+          rules:
+          - builtin: phoneNumber
+      - webhook:
+          target:
+            host: localhost:8100
+      response:
+      - regex:
+          action: reject
+          rules:
+          - builtin: ssn
+          - builtin: email
+      - webhook:
+          target:
+            host: localhost:8100
+  models:
+  - name: "openai/*"
+    provider: openAI
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      apiKey: "$OPENAI_API_KEY"
+    transformation:
+      model: llmRequest.model.stripPrefix("openai/")
+  - name: course-chat
+    provider: openAI
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL"
+      apiKey: "$OPENAI_API_KEY"
+    transformation:
+      max_tokens: "min(llmRequest.max_tokens, 500)"
+  - name: moderated-chat
+    provider: openAI
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL"
+      apiKey: "$OPENAI_API_KEY"
+    guardrails:
+      request:
+      - openAIModeration:
+          model: omni-moderation-latest
+          policies:
+            backendAuth:
+              key: "$OPENAI_API_KEY"
+        rejection:
+          body: "Content blocked by moderation policy"
+  - name: small
+    visibility: internal
+    provider: openAI
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL_SMALL"
+      apiKey: "$OPENAI_API_KEY"
+  - name: large
+    visibility: internal
+    provider: openAI
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL"
+      apiKey: "$OPENAI_API_KEY"
+  - name: broken
+    visibility: internal
+    provider: ollama
+    params:
+      model: "$COURSE_MODEL"
+      baseUrl: http://localhost:11999/v1
+    health:
+      eviction:
+        consecutiveFailures: 1
+        duration: 30s
+  virtualModels:
+  - name: fast
+    routing:
+      weighted:
+        targets:
+        - model: small
+          weight: 1
+  - name: smart
+    routing:
+      weighted:
+        targets:
+        - model: large
+          weight: 1
+  - name: ab
+    routing:
+      weighted:
+        targets:
+        - model: large
+          weight: 90
+        - model: small
+          weight: 10
+  - name: resilient
+    routing:
+      failover:
+        targets:
+        - model: broken
+          priority: 0
+        - model: large
+          priority: 1
+  - name: tiered
+    routing:
+      conditional:
+        targets:
+        - model: small
+          when: request.headers["x-tier"] == "free"
+        - model: large

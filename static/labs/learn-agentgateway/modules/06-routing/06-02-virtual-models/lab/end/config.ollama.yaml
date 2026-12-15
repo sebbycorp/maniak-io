@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+config:
+  database:
+    url: sqlite://./data/agw.db
+gateways:
+  default:
+    port: 4000
+ui:
+  gateways: default
+routes:
+- name: echo
+  matches:
+  - path:
+      pathPrefix: /echo
+  backends:
+  - host: 127.0.0.1:8000
+llm:
+  policies:
+    guardrails:
+      streaming: Enabled
+      request:
+      - regex:
+          action: reject
+          rules:
+          - pattern: "(?i)(api[_-]?key|password|secret)\\s*[=:]\\s*\\S+"
+          - pattern: "sk-[A-Za-z0-9_-]{16,}"
+        rejection:
+          status: 400
+          headers:
+            set:
+              content-type: application/json
+          body: '{"error":{"message":"Request contains a credential","code":"credentials_detected"}}'
+      - regex:
+          action: mask
+          rules:
+          - builtin: email
+          - builtin: creditCard
+      - regex:
+          action: audit
+          rules:
+          - builtin: phoneNumber
+      - webhook:
+          target:
+            host: localhost:8100
+      response:
+      - regex:
+          action: reject
+          rules:
+          - builtin: ssn
+          - builtin: email
+      - webhook:
+          target:
+            host: localhost:8100
+  models:
+  - name: "local/*"
+    provider: ollama
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    transformation:
+      model: llmRequest.model.stripPrefix("local/")
+  - name: course-chat
+    provider: ollama
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL"
+    transformation:
+      max_tokens: "min(llmRequest.max_tokens, 500)"
+  - name: moderated-chat
+    provider: ollama
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL"
+    guardrails:
+      request:
+      - openAIModeration:
+          model: omni-moderation-latest
+          policies:
+            backendAuth:
+              key: "$OPENAI_API_KEY"
+        rejection:
+          body: "Content blocked by moderation policy"
+  - name: small
+    visibility: internal
+    provider: ollama
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL_SMALL"
+  - name: large
+    visibility: internal
+    provider: ollama
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL"
+  virtualModels:
+  - name: fast
+    routing:
+      weighted:
+        targets:
+        - model: small
+          weight: 1
+  - name: smart
+    routing:
+      weighted:
+        targets:
+        - model: large
+          weight: 1

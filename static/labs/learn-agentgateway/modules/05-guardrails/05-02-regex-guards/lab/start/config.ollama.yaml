@@ -1,0 +1,34 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+config:
+  database:
+    url: sqlite://./data/agw.db
+gateways:
+  default:
+    port: 4000
+ui:
+  gateways: default
+routes:
+- name: echo
+  matches:
+  - path:
+      pathPrefix: /echo
+  backends:
+  - host: 127.0.0.1:8000
+llm:
+  models:
+  - name: "local/*"
+    provider: ollama
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    transformation:
+      model: llmRequest.model.stripPrefix("local/")
+  - name: course-chat
+    provider: ollama
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL"

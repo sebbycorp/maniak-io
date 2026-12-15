@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+config:
+  database:
+    url: sqlite://./data/agw.db
+gateways:
+  default:
+    port: 4000
+ui:
+  gateways: default
+routes:
+- name: echo
+  matches:
+  - path:
+      pathPrefix: /echo
+  backends:
+  - host: 127.0.0.1:8000
+llm:
+  models:
+  - name: "llama3.2:3b"
+    provider: ollama

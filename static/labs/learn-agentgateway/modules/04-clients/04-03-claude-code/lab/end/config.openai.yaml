@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+config:
+  database:
+    url: sqlite://./data/agw.db
+gateways:
+  default:
+    port: 4000
+ui:
+  gateways: default
+routes:
+- name: echo
+  matches:
+  - path:
+      pathPrefix: /echo
+  backends:
+  - host: 127.0.0.1:8000
+llm:
+  models:
+  - name: "openai/*"
+    provider: openAI
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      apiKey: "$OPENAI_API_KEY"
+    transformation:
+      model: llmRequest.model.stripPrefix("openai/")
+  - name: course-chat
+    provider: openAI
+    requestHeaders:
+      remove:
+      - authorization
+      - x-api-key
+    params:
+      model: "$COURSE_MODEL"
+      apiKey: "$OPENAI_API_KEY"

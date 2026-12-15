@@ -1,0 +1,23 @@
+# Your settings and keys. Never commit these.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+keys/
+tokens/
+*.jwt
+
+# agentgateway runtime data (request logs, generated session key)
+*.db
+*.db-shm
+*.db-wal
+data/
+agw-course/
+
+# Tooling
+.venv/
+__pycache__/
+node_modules/
+.DS_Store
+*.log

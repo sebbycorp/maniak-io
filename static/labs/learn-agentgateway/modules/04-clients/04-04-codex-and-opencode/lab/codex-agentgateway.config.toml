@@ -1,0 +1,10 @@
+# Codex profile for agentgateway. Copy to ~/.codex/agentgateway.config.toml and run:
+#   codex --profile agentgateway -m course-chat
+# Paths A and B only: Codex speaks the Responses API, which the Anthropic provider rejects.
+model_provider = "agentgateway"
+
+[model_providers.agentgateway]
+name = "OpenAI via agentgateway"
+base_url = "http://localhost:4000/v1"
+wire_api = "responses"
+env_key = "AGENTGATEWAY_API_KEY"
