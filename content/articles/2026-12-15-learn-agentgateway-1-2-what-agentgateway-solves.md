@@ -63,5 +63,5 @@ The binary is the same in three places: on your laptop, next to your apps; on a 
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [1.1 Why AI traffic needs its own gateway](/articles/2026-12-15-learn-agentgateway-1-1-why-ai-traffic-needs-its-own-gateway/)
-- Next: 1.3 Why it's built in Rust (coming soon)
+- Next: [1.3 Why it's built in Rust](/articles/2026-12-15-learn-agentgateway-1-3-why-its-built-in-rust/)
 - Upstream: [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway)
