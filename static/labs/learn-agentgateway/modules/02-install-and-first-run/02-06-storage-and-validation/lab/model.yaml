@@ -1,0 +1,4 @@
+kind: llm.model
+value:
+  name: llama3.2:3b
+  provider: ollama

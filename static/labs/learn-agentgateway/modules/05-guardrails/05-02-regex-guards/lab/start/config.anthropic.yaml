@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+config:
+  database:
+    url: sqlite://./data/agw.db
+gateways:
+  default:
+    port: 4000
+ui:
+  gateways: default
+routes:
+- name: echo
+  matches:
+  - path:
+      pathPrefix: /echo
+  backends:
+  - host: 127.0.0.1:8000
+llm:
+  models:
+  - name: "anthropic/*"
+    provider: anthropic
+    params:
+      apiKey: "$ANTHROPIC_API_KEY"
+    transformation:
+      model: llmRequest.model.stripPrefix("anthropic/")
+  - name: course-chat
+    provider: anthropic
+    params:
+      model: "$COURSE_MODEL"
+      apiKey: "$ANTHROPIC_API_KEY"

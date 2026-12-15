@@ -1,0 +1,12 @@
+# Readonly standalone chart. Helm renders config into the proxy config.yaml.
+# No database: the UI can be opened, and it cannot save changes.
+# ClusterIP: the chart defaults to LoadBalancer. Kind never assigns an external
+# address, and helm --wait would sit there until it times out. The lab
+# port-forwards the admin port instead.
+gateway:
+  service:
+    type: ClusterIP
+config:
+  gateways:
+    default:
+      port: 4000

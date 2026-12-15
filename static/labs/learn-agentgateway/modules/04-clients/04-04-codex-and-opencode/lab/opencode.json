@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "agentgateway/course-chat",
+  "provider": {
+    "agentgateway": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "agentgateway",
+      "options": {
+        "baseURL": "http://localhost:4000/v1",
+        "apiKey": "{env:AGENTGATEWAY_API_KEY}"
+      },
+      "models": {
+        "course-chat": {
+          "name": "course-chat"
+        }
+      }
+    }
+  }
+}

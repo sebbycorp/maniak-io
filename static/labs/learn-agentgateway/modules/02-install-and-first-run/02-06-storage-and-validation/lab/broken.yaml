@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://agentgateway.dev/schema/config
+config:
+  database:
+    url: sqlite://./data/agw.db
+gateways:
+  default:
+    port: "four thousand"
+ui:
+  gateways: default
+routes:
+- name: echo
+  backends:
+  - host: 127.0.0.1:8000
