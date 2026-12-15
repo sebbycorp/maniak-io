@@ -96,7 +96,7 @@ Research this topic
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [1.4 Architecture tour](/articles/2026-12-15-learn-agentgateway-1-4-architecture-tour/) · [video](https://youtu.be/9RgMljHcRAA)
-- Next: 2.1 Install the binary
+- Next: [2.1 Install the binary](/articles/2026-12-15-learn-agentgateway-2-1-install-the-binary/)
 - LLM: [LLM](https://agentgateway.dev/docs/standalone/latest/documentation/llm/about/)
 - MCP: [MCP](https://agentgateway.dev/docs/standalone/latest/documentation/mcp/about/)
 - A2A: [A2A](https://agentgateway.dev/docs/standalone/latest/documentation/agent/about/)

@@ -1,6 +1,6 @@
 ---
 title: "Learn agentgateway: the full course"
-date: 2026-12-15T00:09:00Z
+date: 2026-12-15T00:10:00Z
 draft: false
 description: "Index for the learn agentgateway course: 40 lessons on the open-source gateway for LLM, MCP, and A2A traffic, the YouTube playlist, and the lab files."
 categories:
@@ -75,7 +75,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 
 | Lesson | Video | Notes | Lab |
 |---|---|---|---|
-| 2.1 Install the binary | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-01-install/lab/README.md) |
+| 2.1 Install the binary | [watch](https://youtu.be/YgrG0Q_7pk0) | [notes](/articles/2026-12-15-learn-agentgateway-2-1-install-the-binary/) | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-01-install/lab/README.md) |
 | 2.2 Zero-config start | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-02-zero-config/lab/README.md) |
 | 2.3 Your first config.yaml | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-03-first-config/lab/README.md) |
 | 2.4 The UI tour | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-04-ui-tour/lab/README.md) |
