@@ -98,7 +98,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/02-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [1.5 Four kinds of traffic](/articles/2026-12-15-learn-agentgateway-1-5-four-kinds-of-traffic/) · [video](https://youtu.be/4sqwGNWLv_s)
-- Next: 2.2 Zero-config start
+- Next: [2.2 Zero-config start](/articles/2026-12-15-learn-agentgateway-2-2-zero-config-start/)
 - Lab: [02-01-install](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/02-install-and-first-run/02-01-install/lab)
 - Install: [Install the binary](https://agentgateway.dev/docs/standalone/latest/documentation/setup/install/binary/)
 - Release: [v1.8.1](https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1)
