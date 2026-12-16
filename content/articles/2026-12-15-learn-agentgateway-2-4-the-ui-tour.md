@@ -91,7 +91,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/02-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [2.3 Your first config.yaml](/articles/2026-12-15-learn-agentgateway-2-3-your-first-config-yaml/) · [video](https://youtu.be/Y4jYfmUpJbc)
-- Next: 2.5 The local database: the foundation for logs and cost
+- Next: [2.5 The local database: the foundation for logs and cost](/articles/2026-12-15-learn-agentgateway-2-5-the-local-database/)
 - Lab: [02-04-ui-tour](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/02-install-and-first-run/02-04-ui-tour/lab)
 - Launch the UI: [Launch the UI](https://agentgateway.dev/docs/standalone/latest/documentation/setup/ui/launch-ui/)
 - Gateway UI: [Gateway UI](https://agentgateway.dev/docs/standalone/latest/documentation/setup/ui/gateway-ui/)
