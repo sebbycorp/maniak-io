@@ -176,7 +176,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/03-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [3.1 LLM quickstart: your model through the gateway](/articles/2026-12-16-learn-agentgateway-3-1-llm-quickstart/) · [video](https://youtu.be/BmDzBhmrG6w)
-- Next: 3.3 One endpoint, many API formats
+- Next: [3.3 One endpoint, many API formats](/articles/2026-12-16-learn-agentgateway-3-3-api-formats/)
 - Lab: [03-02-model-names](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/03-providers/03-02-model-names/lab)
 - Choose how to expose models: [Choose how to expose models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/about/#choose-how-to-expose-models)
 - Models API: [Models API](https://agentgateway.dev/docs/standalone/latest/documentation/llm/api-types/models/)
