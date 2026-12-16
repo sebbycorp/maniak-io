@@ -125,7 +125,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/02-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [2.5 The local database: the foundation for logs and cost](/articles/2026-12-15-learn-agentgateway-2-5-the-local-database/) · [video](https://youtu.be/g2V0LYi3-0g)
-- Next: 3.1 LLM quickstart: your model through the gateway
+- Next: [3.1 LLM quickstart: your model through the gateway](/articles/2026-12-16-learn-agentgateway-3-1-llm-quickstart/)
 - Lab: [02-06-storage-and-validation](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/02-install-and-first-run/02-06-storage-and-validation/lab)
 - Storage modes: [Storage modes](https://agentgateway.dev/docs/standalone/latest/documentation/setup/storage/)
 - agctl: [agctl standalone](https://agentgateway.dev/docs/standalone/latest/reference/agctl/)
