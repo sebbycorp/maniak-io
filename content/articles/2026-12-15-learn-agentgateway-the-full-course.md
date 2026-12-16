@@ -1,6 +1,6 @@
 ---
 title: "Learn agentgateway: the full course"
-date: 2026-12-16T00:22:00Z
+date: 2026-12-16T00:24:00Z
 draft: false
 description: "Index for the learn agentgateway course: 40 lessons on the open-source gateway for LLM, MCP, and A2A traffic, the YouTube playlist, and the lab files."
 categories:
@@ -89,7 +89,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 | 3.1 LLM quickstart | [watch](https://youtu.be/BmDzBhmrG6w) | [notes](/articles/2026-12-16-learn-agentgateway-3-1-llm-quickstart/) | [lab](/labs/learn-agentgateway/modules/03-providers/03-01-llm-quickstart/lab/README.md) |
 | 3.2 How model names are matched | [watch](https://youtu.be/rdMLTXiU5tk) | [notes](/articles/2026-12-16-learn-agentgateway-3-2-model-names/) | [lab](/labs/learn-agentgateway/modules/03-providers/03-02-model-names/lab/README.md) |
 | 3.3 One endpoint, many API formats | [watch](https://youtu.be/O1L9gO6D63g) | [notes](/articles/2026-12-16-learn-agentgateway-3-3-api-formats/) | [lab](/labs/learn-agentgateway/modules/03-providers/03-03-api-formats/lab/README.md) |
-| 3.4 Many providers, one gateway | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/03-providers/03-04-many-providers/lab/README.md) |
+| 3.4 Many providers, one gateway | [watch](https://youtu.be/CTNmKXhBWw0) | [notes](/articles/2026-12-16-learn-agentgateway-3-4-many-providers/) | [lab](/labs/learn-agentgateway/modules/03-providers/03-04-many-providers/lab/README.md) |
 
 ### Module 4 · Clients
 
