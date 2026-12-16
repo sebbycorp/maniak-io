@@ -115,7 +115,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/02-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [2.4 The UI tour](/articles/2026-12-15-learn-agentgateway-2-4-the-ui-tour/) · [video](https://youtu.be/8VKIuLNZEmU)
-- Next: 2.6 Storage modes, validation and config_dump
+- Next: [2.6 Storage modes, validation and config_dump](/articles/2026-12-15-learn-agentgateway-2-6-storage-and-validation/)
 - Lab: [02-05-local-database](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/02-install-and-first-run/02-05-local-database/lab)
 - Database: [Database](https://agentgateway.dev/docs/standalone/latest/documentation/setup/database/)
 - Store logs: [Store logs in a database](https://agentgateway.dev/docs/standalone/latest/documentation/observability/access-logs/database/)

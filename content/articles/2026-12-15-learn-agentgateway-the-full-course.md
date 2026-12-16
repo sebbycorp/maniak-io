@@ -1,6 +1,6 @@
 ---
 title: "Learn agentgateway: the full course"
-date: 2026-12-15T00:15:00Z
+date: 2026-12-15T00:16:00Z
 draft: false
 description: "Index for the learn agentgateway course: 40 lessons on the open-source gateway for LLM, MCP, and A2A traffic, the YouTube playlist, and the lab files."
 categories:
@@ -80,7 +80,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 | 2.3 Your first config.yaml | [watch](https://youtu.be/Y4jYfmUpJbc) | [notes](/articles/2026-12-15-learn-agentgateway-2-3-your-first-config-yaml/) | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-03-first-config/lab/README.md) |
 | 2.4 The UI tour | [watch](https://youtu.be/8VKIuLNZEmU) | [notes](/articles/2026-12-15-learn-agentgateway-2-4-the-ui-tour/) | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-04-ui-tour/lab/README.md) |
 | 2.5 The local database | [watch](https://youtu.be/g2V0LYi3-0g) | [notes](/articles/2026-12-15-learn-agentgateway-2-5-the-local-database/) | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-05-local-database/lab/README.md) |
-| 2.6 Storage modes, validation, and config_dump | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-06-storage-and-validation/lab/README.md) |
+| 2.6 Storage modes, validation, and config_dump | [watch](https://youtu.be/Vf3xsyWu2h4) | [notes](/articles/2026-12-15-learn-agentgateway-2-6-storage-and-validation/) | [lab](/labs/learn-agentgateway/modules/02-install-and-first-run/02-06-storage-and-validation/lab/README.md) |
 
 ### Module 3 · Providers
 
