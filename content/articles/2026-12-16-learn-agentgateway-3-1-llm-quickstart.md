@@ -160,7 +160,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/03-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [2.6 Storage modes, validation and config_dump](/articles/2026-12-15-learn-agentgateway-2-6-storage-and-validation/) · [video](https://youtu.be/Vf3xsyWu2h4)
-- Next: 3.2 How model names are matched
+- Next: [3.2 How model names are matched](/articles/2026-12-16-learn-agentgateway-3-2-model-names/)
 - Lab: [03-01-llm-quickstart](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/03-providers/03-01-llm-quickstart/lab)
 - LLM quickstart: [LLM quickstart](https://agentgateway.dev/docs/standalone/latest/documentation/quickstart/llm/)
 - Ollama: [Ollama provider](https://agentgateway.dev/docs/standalone/latest/integrations/llm/providers/ollama/)
