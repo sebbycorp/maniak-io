@@ -169,7 +169,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/03-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [3.3 One endpoint, many API formats](/articles/2026-12-16-learn-agentgateway-3-3-api-formats/) · [video](https://youtu.be/O1L9gO6D63g)
-- Next: 4.1 curl, the Chat Playground and Client Setup
+- Next: [4.1 curl, the Chat Playground and Client Setup](/articles/2026-12-16-learn-agentgateway-4-1-curl-and-playground/)
 - Lab: [03-04-many-providers](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/03-providers/03-04-many-providers/lab)
 - Multiple LLM providers: [Multiple LLM providers](https://agentgateway.dev/docs/standalone/latest/integrations/llm/providers/multiple-llms/)
 - Providers: [Providers](https://agentgateway.dev/docs/standalone/latest/documentation/llm/providers/)
