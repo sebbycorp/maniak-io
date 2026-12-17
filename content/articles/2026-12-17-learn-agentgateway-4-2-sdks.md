@@ -220,7 +220,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/04-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [4.1 curl, the Chat Playground and Client Setup](/articles/2026-12-16-learn-agentgateway-4-1-curl-and-playground/) · [video](https://youtu.be/UaCwiYaXqvM)
-- Next: 4.3 Claude Code through the gateway
+- Next: [4.3 Claude Code through the gateway](/articles/2026-12-17-learn-agentgateway-4-3-claude-code/)
 - Lab: [04-02-sdks](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/04-clients/04-02-sdks/lab)
 - OpenAI SDK: [OpenAI SDK](https://agentgateway.dev/docs/standalone/latest/integrations/llm/clients/openai-sdk/)
 - Messages API: [Messages API](https://agentgateway.dev/docs/standalone/latest/documentation/llm/api-types/messages/)
