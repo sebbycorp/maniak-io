@@ -237,7 +237,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/04-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [4.3 Claude Code through the gateway](/articles/2026-12-17-learn-agentgateway-4-3-claude-code/) · [video](https://youtu.be/iAX2OCJhERU)
-- Next: 5.1 How guardrails work
+- Next: [5.1 How guardrails work](/articles/2026-12-17-learn-agentgateway-5-1-how-guardrails-work/)
 - Lab: [04-04-codex-and-opencode](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/04-clients/04-04-codex-and-opencode/lab)
 - Codex: [Codex](https://agentgateway.dev/docs/standalone/latest/integrations/llm/clients/codex/)
 - OpenCode: [OpenCode](https://agentgateway.dev/docs/standalone/latest/integrations/llm/clients/opencode/)
