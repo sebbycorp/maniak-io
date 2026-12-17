@@ -1,6 +1,6 @@
 ---
 title: "Learn agentgateway: the full course"
-date: 2026-12-17T00:30:00Z
+date: 2026-12-17T00:32:00Z
 draft: false
 description: "Index for the learn agentgateway course: 40 lessons on the open-source gateway for LLM, MCP, and A2A traffic, the YouTube playlist, and the lab files."
 categories:
@@ -98,7 +98,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 | 4.1 curl, the Chat Playground, and Client Setup | [watch](https://youtu.be/UaCwiYaXqvM) | [notes](/articles/2026-12-16-learn-agentgateway-4-1-curl-and-playground/) | [lab](/labs/learn-agentgateway/modules/04-clients/04-01-curl-and-playground/lab/README.md) |
 | 4.2 The OpenAI and Anthropic SDKs | [watch](https://youtu.be/K83dG9C-t0Q) | [notes](/articles/2026-12-17-learn-agentgateway-4-2-sdks/) | [lab](/labs/learn-agentgateway/modules/04-clients/04-02-sdks/lab/README.md) |
 | 4.3 Claude Code through the gateway | [watch](https://youtu.be/iAX2OCJhERU) | [notes](/articles/2026-12-17-learn-agentgateway-4-3-claude-code/) | [lab](/labs/learn-agentgateway/modules/04-clients/04-03-claude-code/lab/README.md) |
-| 4.4 Codex, OpenCode, and other agents | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/04-clients/04-04-codex-and-opencode/lab/README.md) |
+| 4.4 Codex, OpenCode, and other agents | [watch](https://youtu.be/7PkrDnV9ow0) | [notes](/articles/2026-12-17-learn-agentgateway-4-4-codex-and-opencode/) | [lab](/labs/learn-agentgateway/modules/04-clients/04-04-codex-and-opencode/lab/README.md) |
 
 ### Module 5 · Guardrails
 
