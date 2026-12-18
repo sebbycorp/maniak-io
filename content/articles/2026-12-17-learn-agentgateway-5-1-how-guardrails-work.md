@@ -86,6 +86,6 @@ Each request logs what the guards did:
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [4.4 Codex, OpenCode and other agents](/articles/2026-12-17-learn-agentgateway-4-4-codex-and-opencode/) · [video](https://youtu.be/7PkrDnV9ow0)
-- Next: 5.2 Regex guards: credentials and personal data
+- Next: [5.2 Regex guards: credentials and personal data](/articles/2026-12-18-learn-agentgateway-5-2-regex-guards/)
 - About guardrails: [About guardrails](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/overview/)
 - Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)

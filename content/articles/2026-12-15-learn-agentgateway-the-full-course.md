@@ -1,6 +1,6 @@
 ---
 title: "Learn agentgateway: the full course"
-date: 2026-12-17T00:33:00Z
+date: 2026-12-18T12:01:00Z
 draft: false
 description: "Index for the learn agentgateway course: 40 lessons on the open-source gateway for LLM, MCP, and A2A traffic, the YouTube playlist, and the lab files."
 categories:
@@ -105,7 +105,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 | Lesson | Video | Notes | Lab |
 |---|---|---|---|
 | 5.1 How guardrails work | [watch](https://youtu.be/cF5UlwpS0MU) | [notes](/articles/2026-12-17-learn-agentgateway-5-1-how-guardrails-work/) | no lab |
-| 5.2 Regex guards | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/05-guardrails/05-02-regex-guards/lab/README.md) |
+| 5.2 Regex guards (credentials and personal data) | [watch](https://youtu.be/P9TPoxansA8) | [notes](/articles/2026-12-18-learn-agentgateway-5-2-regex-guards/) | [lab](/labs/learn-agentgateway/modules/05-guardrails/05-02-regex-guards/lab/README.md) |
 | 5.3 Webhook guardrails | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/05-guardrails/05-03-webhook/lab/README.md) |
 | 5.4 Moderation and cloud guardrails | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/05-guardrails/05-04-moderation-and-cloud/lab/README.md) |
 | 5.5 Layered guardrails, and streaming | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/05-guardrails/05-05-layered/lab/README.md) |
