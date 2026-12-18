@@ -136,7 +136,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/05-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [5.1 How guardrails work](/articles/2026-12-17-learn-agentgateway-5-1-how-guardrails-work/) · [video](https://youtu.be/cF5UlwpS0MU)
-- Next: 5.3 Webhook guardrails: your own policy service
+- Next: [5.3 Webhook guardrails: your own policy service](/articles/2026-12-18-learn-agentgateway-5-3-webhook/)
 - Regex filters: [Regex filters](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/regex/)
 - Audit mode: [Audit mode](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/overview/)
 - Lab: [05-02-regex-guards](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/05-guardrails/05-02-regex-guards/lab)
