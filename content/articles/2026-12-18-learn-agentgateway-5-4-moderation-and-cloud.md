@@ -127,7 +127,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/05-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [5.3 Webhook guardrails (your own policy service)](/articles/2026-12-18-learn-agentgateway-5-3-webhook/) · [video](https://youtu.be/LjJFGhHeAjs)
-- Next: 5.5 Layered guardrails, and streaming
+- Next: [5.5 Layered guardrails, and streaming](/articles/2026-12-18-learn-agentgateway-5-5-layered/)
 - OpenAI moderation: [OpenAI moderation](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/moderation/)
 - Bedrock Guardrails: [Bedrock Guardrails](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/bedrock-guardrails/)
 - Azure Content Safety: [Azure Content Safety](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/azure-content-safety/)
