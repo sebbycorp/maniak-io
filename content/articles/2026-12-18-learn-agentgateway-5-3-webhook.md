@@ -176,7 +176,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/05-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [5.2 Regex guards (credentials and personal data)](/articles/2026-12-18-learn-agentgateway-5-2-regex-guards/) · [video](https://youtu.be/P9TPoxansA8)
-- Next: 5.4 Moderation and cloud guardrails
+- Next: [5.4 Moderation and cloud guardrails](/articles/2026-12-18-learn-agentgateway-5-4-moderation-and-cloud/)
 - Custom webhooks: [Custom webhooks](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/webhooks/)
 - Partner guardrails: [Partner guardrails](https://agentgateway.dev/docs/standalone/latest/integrations/llm/guardrails/deepkeep/)
 - Lab: [05-03-webhook](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/05-guardrails/05-03-webhook/lab)
