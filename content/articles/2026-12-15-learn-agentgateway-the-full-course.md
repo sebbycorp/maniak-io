@@ -1,6 +1,6 @@
 ---
 title: "Learn agentgateway: the full course"
-date: 2026-12-19T16:36:00Z
+date: 2026-12-19T19:35:00Z
 draft: false
 description: "Index for the learn agentgateway course: 40 lessons on the open-source gateway for LLM, MCP, and A2A traffic, the YouTube playlist, and the lab files."
 categories:
@@ -117,7 +117,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 | 6.1 Transformations | [watch](https://youtu.be/MYlBwmOdqEY) | [notes](/articles/2026-12-18-learn-agentgateway-6-1-transformations/) | [lab](/labs/learn-agentgateway/modules/06-routing/06-01-transformations/lab/README.md) |
 | 6.2 Virtual models | [watch](https://youtu.be/yB2w2HV6zY8) | [notes](/articles/2026-12-19-learn-agentgateway-6-2-virtual-models/) | [lab](/labs/learn-agentgateway/modules/06-routing/06-02-virtual-models/lab/README.md) |
 | 6.3 Weighted routing | [watch](https://youtu.be/aFZg6DSLmm4) | [notes](/articles/2026-12-19-learn-agentgateway-6-3-weighted/) | [lab](/labs/learn-agentgateway/modules/06-routing/06-03-weighted/lab/README.md) |
-| 6.4 Failover | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/06-routing/06-04-failover/lab/README.md) |
+| 6.4 Failover | [watch](https://youtu.be/Usn1hKAw2-g) | [notes](/articles/2026-12-19-learn-agentgateway-6-4-failover/) | [lab](/labs/learn-agentgateway/modules/06-routing/06-04-failover/lab/README.md) |
 | 6.5 Conditional routing | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/06-routing/06-05-conditional/lab/README.md) |
 | 6.6 Callout routing | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/06-routing/06-06-callout/lab/README.md) |
 | 6.7 Hybrid routing | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/06-routing/06-07-hybrid/lab/README.md) |
