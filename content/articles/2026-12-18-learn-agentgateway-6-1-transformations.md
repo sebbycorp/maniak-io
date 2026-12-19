@@ -94,7 +94,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [5.5 Layered guardrails, and streaming](/articles/2026-12-18-learn-agentgateway-5-5-layered/) · [video](https://youtu.be/7hF5MraOCro)
-- Next: 6.2 Virtual models: fast and smart
+- Next: [6.2 Virtual models: fast and smart](/articles/2026-12-19-learn-agentgateway-6-2-virtual-models/)
 - Transform requests: [Transform requests](https://agentgateway.dev/docs/standalone/latest/documentation/llm/transformations/)
 - CEL playground: [CEL playground](https://agentgateway.dev/docs/standalone/latest/reference/cel/playground/)
 - Lab: [06-01-transformations](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-01-transformations/lab)
