@@ -152,7 +152,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/05-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [5.4 Moderation and cloud guardrails](/articles/2026-12-18-learn-agentgateway-5-4-moderation-and-cloud/) · [video](https://youtu.be/gMycZc6J9xk)
-- Next: 6.1 Transformations: rewrite requests in flight
+- Next: [6.1 Transformations: rewrite requests in flight](/articles/2026-12-18-learn-agentgateway-6-1-transformations/)
 - Multi-layered guardrails: [Multi-layered guardrails](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/multi-layer/)
 - Streaming guardrails: [Streaming guardrails](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/overview/)
 - Lab: [05-05-layered](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/05-guardrails/05-05-layered/lab)
