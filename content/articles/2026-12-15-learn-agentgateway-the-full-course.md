@@ -1,6 +1,6 @@
 ---
 title: "Learn agentgateway: the full course"
-date: 2026-12-20T16:35:00Z
+date: 2026-12-20T19:38:00Z
 draft: false
 description: "Index for the learn agentgateway course: 40 lessons on the open-source gateway for LLM, MCP, and A2A traffic, the YouTube playlist, and the lab files."
 categories:
@@ -127,7 +127,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 | Lesson | Video | Notes | Lab |
 |---|---|---|---|
 | 14.1 Two ways to run it | [watch](https://youtu.be/3LhaKq6bmrQ) | [notes](/articles/2026-12-20-learn-agentgateway-14-1-two-ways/) | [lab](/labs/learn-agentgateway/modules/14-kubernetes/14-01-two-ways/lab/README.md) |
-| 14.2 A local cluster | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/14-kubernetes/14-02-local-cluster/lab/README.md) |
+| 14.2 A local cluster | [watch](https://youtu.be/D3oMoSzzW3c) | [notes](/articles/2026-12-20-learn-agentgateway-14-2-local-cluster/) | [lab](/labs/learn-agentgateway/modules/14-kubernetes/14-02-local-cluster/lab/README.md) |
 | 14.3 Standalone on Kubernetes | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/14-kubernetes/14-03-standalone-helm/lab/README.md) |
 | 14.4 The control plane | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/14-kubernetes/14-04-control-plane/lab/README.md) |
 | 14.5 An HTTP route | coming soon | coming soon | [lab](/labs/learn-agentgateway/modules/14-kubernetes/14-05-http-route/lab/README.md) |

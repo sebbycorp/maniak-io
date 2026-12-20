@@ -101,7 +101,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/14-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [6.7 Hybrid routing: local first, cloud as backup](/articles/2026-12-20-learn-agentgateway-6-7-hybrid/) · [video](https://youtu.be/0zUMJJ1Iy4E)
-- Next: 14.2 A local cluster
+- Next: [14.2 A local cluster](/articles/2026-12-20-learn-agentgateway-14-2-local-cluster/)
 - Standalone install: [Standalone Helm install](https://agentgateway.dev/docs/standalone/latest/setup/install/helm/)
 - Kubernetes install: [Kubernetes install](https://agentgateway.dev/docs/kubernetes/latest/quickstart/install/)
 - Release: [v1.8.1](https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1)
