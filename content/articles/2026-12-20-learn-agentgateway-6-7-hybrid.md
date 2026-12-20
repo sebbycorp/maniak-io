@@ -132,7 +132,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [6.6 Callout routing: let your code pick the model](/articles/2026-12-19-learn-agentgateway-6-6-callout/) · [video](https://youtu.be/xX-oyvTfs68)
-- Next: 7.1 Request logs in depth
+- Next: [14.1 Two ways to run it](/articles/2026-12-20-learn-agentgateway-14-1-two-ways/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
 - Multiple LLM providers: [Multiple LLM providers](https://agentgateway.dev/docs/standalone/latest/integrations/llm/providers/multiple-llms/)
 - Lab: [06-07-hybrid](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-07-hybrid/lab)
