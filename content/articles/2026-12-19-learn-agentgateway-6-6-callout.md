@@ -150,7 +150,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [6.5 Conditional routing: tiers from a header](/articles/2026-12-19-learn-agentgateway-6-5-conditional/) · [video](https://youtu.be/ZZQH4RoIny0)
-- Next: 6.7 Hybrid routing: local first, cloud as backup
+- Next: [6.7 Hybrid routing: local first, cloud as backup](/articles/2026-12-20-learn-agentgateway-6-7-hybrid/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
 - Example routers: [agentgateway examples](https://github.com/agentgateway/agentgateway/tree/v1.8.1/examples)
 - Lab: [06-06-callout](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-06-callout/lab)
