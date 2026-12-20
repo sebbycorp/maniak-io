@@ -108,5 +108,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Previous: [6.2 Virtual models: fast and smart](/articles/2026-12-19-learn-agentgateway-6-2-virtual-models/) · [video](https://youtu.be/yB2w2HV6zY8)
 - Next: [6.4 Failover: when a model goes down](/articles/2026-12-19-learn-agentgateway-6-4-failover/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
-- Lab: [06-03-weighted](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-03-weighted/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [06-03-weighted](/labs/learn-agentgateway/modules/06-routing/06-03-weighted/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

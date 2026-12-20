@@ -4,10 +4,13 @@
 
 ## Steps
 
-1. Clone the course:
+1. Download the course labs and make the folder its own git root:
    ```sh
-   git clone https://github.com/agentgateway-course/learn-agentgateway
+   curl -L https://github.com/sebbycorp/maniak-io/archive/refs/heads/main.tar.gz | tar -xz
+   mv maniak-io-main/static/labs/learn-agentgateway learn-agentgateway
+   rm -rf maniak-io-main
    cd learn-agentgateway
+   git init
    ```
 2. Create your settings file and add a session key:
    ```sh

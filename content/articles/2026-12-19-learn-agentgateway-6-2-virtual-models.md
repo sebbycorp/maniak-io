@@ -146,5 +146,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Previous: [6.1 Transformations: rewrite requests in flight](/articles/2026-12-18-learn-agentgateway-6-1-transformations/) · [video](https://youtu.be/MYlBwmOdqEY)
 - Next: [6.3 Weighted routing: test a new model safely](/articles/2026-12-19-learn-agentgateway-6-3-weighted/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
-- Lab: [06-02-virtual-models](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-02-virtual-models/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [06-02-virtual-models](/labs/learn-agentgateway/modules/06-routing/06-02-virtual-models/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

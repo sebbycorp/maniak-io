@@ -97,5 +97,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Next: [6.6 Callout routing: let your code pick the model](/articles/2026-12-19-learn-agentgateway-6-6-callout/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
 - CEL reference: [CEL](https://agentgateway.dev/docs/standalone/latest/reference/cel/)
-- Lab: [06-05-conditional](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-05-conditional/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [06-05-conditional](/labs/learn-agentgateway/modules/06-routing/06-05-conditional/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

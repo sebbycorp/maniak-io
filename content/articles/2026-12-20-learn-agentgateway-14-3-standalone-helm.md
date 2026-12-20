@@ -131,5 +131,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/14-
 - Previous: [14.2 A local cluster](/articles/2026-12-20-learn-agentgateway-14-2-local-cluster/) · [video](https://youtu.be/D3oMoSzzW3c)
 - Next: 14.4 The control plane
 - Standalone Helm: [Standalone Helm](https://agentgateway.dev/docs/standalone/latest/setup/install/helm/)
-- Lab: [14-03-standalone-helm](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/14-kubernetes/14-03-standalone-helm/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [14-03-standalone-helm](/labs/learn-agentgateway/modules/14-kubernetes/14-03-standalone-helm/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

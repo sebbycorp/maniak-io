@@ -105,5 +105,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/14-
 - Standalone install: [Standalone Helm install](https://agentgateway.dev/docs/standalone/latest/setup/install/helm/)
 - Kubernetes install: [Kubernetes install](https://agentgateway.dev/docs/kubernetes/latest/quickstart/install/)
 - Release: [v1.8.1](https://github.com/agentgateway/agentgateway/releases/tag/v1.8.1)
-- Lab: [14-01-two-ways](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/14-kubernetes/14-01-two-ways/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [14-01-two-ways](/labs/learn-agentgateway/modules/14-kubernetes/14-01-two-ways/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

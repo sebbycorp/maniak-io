@@ -132,5 +132,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/05-
 - Bedrock Guardrails: [Bedrock Guardrails](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/bedrock-guardrails/)
 - Azure Content Safety: [Azure Content Safety](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/azure-content-safety/)
 - Google Model Armor: [Google Model Armor](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/google-model-armor/)
-- Lab: [05-04-moderation-and-cloud](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/05-guardrails/05-04-moderation-and-cloud/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [05-04-moderation-and-cloud](/labs/learn-agentgateway/modules/05-guardrails/05-04-moderation-and-cloud/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

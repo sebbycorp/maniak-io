@@ -100,4 +100,4 @@ Research this topic
 - LLM: [LLM](https://agentgateway.dev/docs/standalone/latest/documentation/llm/about/)
 - MCP: [MCP](https://agentgateway.dev/docs/standalone/latest/documentation/mcp/about/)
 - A2A: [A2A](https://agentgateway.dev/docs/standalone/latest/documentation/agent/about/)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

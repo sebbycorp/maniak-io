@@ -71,4 +71,4 @@ The docs pages this lesson follows: [Architecture](https://agentgateway.dev/docs
 - Next: [1.5 Four kinds of traffic](/articles/2026-12-15-learn-agentgateway-1-5-four-kinds-of-traffic/)
 - Architecture: [Architecture](https://agentgateway.dev/docs/standalone/latest/documentation/about/architecture/)
 - Database: [Database](https://agentgateway.dev/docs/standalone/latest/documentation/setup/database/)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

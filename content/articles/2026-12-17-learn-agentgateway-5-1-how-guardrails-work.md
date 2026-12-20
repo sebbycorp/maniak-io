@@ -88,4 +88,4 @@ Each request logs what the guards did:
 - Previous: [4.4 Codex, OpenCode and other agents](/articles/2026-12-17-learn-agentgateway-4-4-codex-and-opencode/) · [video](https://youtu.be/7PkrDnV9ow0)
 - Next: [5.2 Regex guards: credentials and personal data](/articles/2026-12-18-learn-agentgateway-5-2-regex-guards/)
 - About guardrails: [About guardrails](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/overview/)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

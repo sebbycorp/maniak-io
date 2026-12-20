@@ -13,7 +13,7 @@ echo "SESSION_KEY=$(openssl rand -hex 32)" >> .env
 
 Config files refer to keys by name, such as `apiKey: "$OPENAI_API_KEY"`. If `SESSION_KEY` is empty, agentgateway generates one and writes it into `config.yaml`.
 
-The videos also link [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway). This directory is the copy published on maniak.io.
+This directory is the copy published on maniak.io.
 
 ## Layout
 
