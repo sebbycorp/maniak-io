@@ -105,7 +105,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/14-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [14.1 Two ways to run it](/articles/2026-12-20-learn-agentgateway-14-1-two-ways/) · [video](https://youtu.be/3LhaKq6bmrQ)
-- Next: 14.3 Standalone on Kubernetes
+- Next: [14.3 Standalone on Kubernetes](/articles/2026-12-20-learn-agentgateway-14-3-standalone-helm/)
 - Kind quick start: [Kind quick start](https://kind.sigs.k8s.io/docs/user/quick-start/)
 - Supported versions: [Supported versions](https://agentgateway.dev/docs/kubernetes/latest/release-notes/versions/)
 - Lab: [14-02-local-cluster](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/14-kubernetes/14-02-local-cluster/lab)
