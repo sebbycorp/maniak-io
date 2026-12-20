@@ -94,7 +94,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [6.4 Failover: when a model goes down](/articles/2026-12-19-learn-agentgateway-6-4-failover/) · [video](https://youtu.be/Usn1hKAw2-g)
-- Next: 6.6 Callout routing: let your code pick the model
+- Next: [6.6 Callout routing: let your code pick the model](/articles/2026-12-19-learn-agentgateway-6-6-callout/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
 - CEL reference: [CEL](https://agentgateway.dev/docs/standalone/latest/reference/cel/)
 - Lab: [06-05-conditional](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-05-conditional/lab)
