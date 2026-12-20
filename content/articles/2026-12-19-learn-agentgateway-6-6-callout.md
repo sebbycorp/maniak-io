@@ -153,5 +153,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Next: [6.7 Hybrid routing: local first, cloud as backup](/articles/2026-12-20-learn-agentgateway-6-7-hybrid/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
 - Example routers: [agentgateway examples](https://github.com/agentgateway/agentgateway/tree/v1.8.1/examples)
-- Lab: [06-06-callout](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-06-callout/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [06-06-callout](/labs/learn-agentgateway/modules/06-routing/06-06-callout/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

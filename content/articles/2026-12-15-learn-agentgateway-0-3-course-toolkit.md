@@ -15,7 +15,7 @@ author: "Sebastian Maniak"
 
 **By Sebastian Maniak**
 
-This lesson gets the toolkit out of the way. You clone the course, create a `.env` that git will not commit, and point your editor at the agentgateway config schema so typos show up before you run anything.
+This lesson gets the toolkit out of the way. You download the course labs, create a `.env` that git will not commit, and point your editor at the agentgateway config schema so typos show up before you run anything.
 
 <div style="max-width:800px;margin:1.5rem auto;">
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;">
@@ -29,7 +29,7 @@ This lesson gets the toolkit out of the way. You clone the course, create a `.en
 
 | Tool | Why it is here |
 |---|---|
-| `git` | Clone the course |
+| `git` | Initialize the lab folder so the check scripts can find the repo root |
 | `curl` and `jq` | Send requests and read the JSON that comes back |
 | Python 3 | A few small helper scripts |
 | Node.js | A lot of MCP servers are started with `npx` |
@@ -40,14 +40,17 @@ This lesson gets the toolkit out of the way. You clone the course, create a `.en
 
 ## Code
 
-The video clones the course repo:
+Download the labs published on this site, then make that folder its own git root:
 
 ```sh
-git clone https://github.com/agentgateway-course/learn-agentgateway
+curl -L https://github.com/sebbycorp/maniak-io/archive/refs/heads/main.tar.gz | tar -xz
+mv maniak-io-main/static/labs/learn-agentgateway learn-agentgateway
+rm -rf maniak-io-main
 cd learn-agentgateway
+git init
 ```
 
-The same labs, configs, and helper scripts are on this site under [/labs/learn-agentgateway/](/labs/learn-agentgateway/README.md). Use that copy if the GitHub repo is not ready yet. Keep the directory layout. The check scripts find `tools/lib.sh` from the git root of the folder you cloned or copied.
+The labs, configs, and helper scripts are under [/labs/learn-agentgateway/](/labs/learn-agentgateway/README.md). Keep the directory layout. The check scripts find `tools/lib.sh` from the git root of this folder, so `git init` is required after the download.
 
 [tools/setup.sh](/labs/learn-agentgateway/tools/setup.sh) is the same setup in one script. It installs the agentgateway binary pinned in [versions.env](/labs/learn-agentgateway/versions.env) (`v1.8.1`), creates `.env`, adds a session key, pulls the Ollama models when you are on path A, and runs `tools/doctor.sh`. `tools/setup.sh --user` installs the binary under `~/.local/bin` instead of `/usr/local/bin`.
 

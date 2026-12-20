@@ -138,5 +138,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Next: [6.5 Conditional routing: tiers from a header](/articles/2026-12-19-learn-agentgateway-6-5-conditional/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
 - OpenAI SDK retries: [Retries](https://github.com/openai/openai-python#retries)
-- Lab: [06-04-failover](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-04-failover/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [06-04-failover](/labs/learn-agentgateway/modules/06-routing/06-04-failover/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

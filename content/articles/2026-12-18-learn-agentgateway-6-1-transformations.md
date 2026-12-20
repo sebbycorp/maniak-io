@@ -97,5 +97,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Next: [6.2 Virtual models: fast and smart](/articles/2026-12-19-learn-agentgateway-6-2-virtual-models/)
 - Transform requests: [Transform requests](https://agentgateway.dev/docs/standalone/latest/documentation/llm/transformations/)
 - CEL playground: [CEL playground](https://agentgateway.dev/docs/standalone/latest/reference/cel/playground/)
-- Lab: [06-01-transformations](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-01-transformations/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [06-01-transformations](/labs/learn-agentgateway/modules/06-routing/06-01-transformations/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

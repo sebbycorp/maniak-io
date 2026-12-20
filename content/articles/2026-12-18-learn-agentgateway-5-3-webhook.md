@@ -179,5 +179,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/05-
 - Next: [5.4 Moderation and cloud guardrails](/articles/2026-12-18-learn-agentgateway-5-4-moderation-and-cloud/)
 - Custom webhooks: [Custom webhooks](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/webhooks/)
 - Partner guardrails: [Partner guardrails](https://agentgateway.dev/docs/standalone/latest/integrations/llm/guardrails/deepkeep/)
-- Lab: [05-03-webhook](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/05-guardrails/05-03-webhook/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [05-03-webhook](/labs/learn-agentgateway/modules/05-guardrails/05-03-webhook/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

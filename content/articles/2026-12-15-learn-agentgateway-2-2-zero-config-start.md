@@ -106,5 +106,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/02-
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [2.1 Install the binary](/articles/2026-12-15-learn-agentgateway-2-1-install-the-binary/) · [video](https://youtu.be/YgrG0Q_7pk0)
 - Next: [2.3 Your first config.yaml](/articles/2026-12-15-learn-agentgateway-2-3-your-first-config-yaml/)
-- Lab: [02-02-zero-config](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/02-install-and-first-run/02-02-zero-config/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [02-02-zero-config](/labs/learn-agentgateway/modules/02-install-and-first-run/02-02-zero-config/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

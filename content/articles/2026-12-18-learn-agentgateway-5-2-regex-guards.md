@@ -139,5 +139,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/05-
 - Next: [5.3 Webhook guardrails: your own policy service](/articles/2026-12-18-learn-agentgateway-5-3-webhook/)
 - Regex filters: [Regex filters](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/regex/)
 - Audit mode: [Audit mode](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/overview/)
-- Lab: [05-02-regex-guards](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/05-guardrails/05-02-regex-guards/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [05-02-regex-guards](/labs/learn-agentgateway/modules/05-guardrails/05-02-regex-guards/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

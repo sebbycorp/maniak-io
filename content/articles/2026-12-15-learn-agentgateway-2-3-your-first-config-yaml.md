@@ -94,6 +94,6 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/02-
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [2.2 Zero-config start](/articles/2026-12-15-learn-agentgateway-2-2-zero-config-start/) · [video](https://youtu.be/V7Q7lUXJuIs)
 - Next: [2.4 The UI tour](/articles/2026-12-15-learn-agentgateway-2-4-the-ui-tour/)
-- Lab: [02-03-first-config](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/02-install-and-first-run/02-03-first-config/lab)
+- Lab: [02-03-first-config](/labs/learn-agentgateway/modules/02-install-and-first-run/02-03-first-config/lab/README.md)
 - HTTP quickstart: [HTTP quickstart](https://agentgateway.dev/docs/standalone/latest/documentation/quickstart/non-agentic-http/)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

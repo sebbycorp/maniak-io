@@ -135,5 +135,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/06-
 - Next: [14.1 Two ways to run it](/articles/2026-12-20-learn-agentgateway-14-1-two-ways/)
 - Virtual models: [Virtual models](https://agentgateway.dev/docs/standalone/latest/documentation/llm/virtual-models/)
 - Multiple LLM providers: [Multiple LLM providers](https://agentgateway.dev/docs/standalone/latest/integrations/llm/providers/multiple-llms/)
-- Lab: [06-07-hybrid](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/06-routing/06-07-hybrid/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [06-07-hybrid](/labs/learn-agentgateway/modules/06-routing/06-07-hybrid/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)

@@ -135,7 +135,7 @@ Published rows link the video and the notes. Everything else is still "coming so
 
 ## Lab files
 
-The videos point at the course repo, [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway). The same labs, configs, manifests, and helper scripts are published here:
+The labs, configs, manifests, and helper scripts are published here:
 
 [maniak.io/labs/learn-agentgateway/](/labs/learn-agentgateway/README.md)
 

@@ -155,5 +155,5 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/05-
 - Next: [6.1 Transformations: rewrite requests in flight](/articles/2026-12-18-learn-agentgateway-6-1-transformations/)
 - Multi-layered guardrails: [Multi-layered guardrails](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/multi-layer/)
 - Streaming guardrails: [Streaming guardrails](https://agentgateway.dev/docs/standalone/latest/documentation/llm/prompt-guards/overview/)
-- Lab: [05-05-layered](https://github.com/agentgateway-course/learn-agentgateway/tree/main/modules/05-guardrails/05-05-layered/lab)
-- Course repo: [agentgateway-course/learn-agentgateway](https://github.com/agentgateway-course/learn-agentgateway)
+- Lab: [05-05-layered](/labs/learn-agentgateway/modules/05-guardrails/05-05-layered/lab/README.md)
+- Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)
