@@ -171,7 +171,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/14-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [14.4 The control plane](/articles/2026-12-20-learn-agentgateway-14-4-control-plane/) · [video](https://youtu.be/pnfvULqZm5c)
-- Next: 14.6 An LLM route
+- Next: [14.6 An LLM route](/articles/2026-12-21-learn-agentgateway-14-6-llm-route/)
 - HTTPRoute: [HTTPRoute](https://gateway-api.sigs.k8s.io/api-types/httproute/)
 - Lab: [14-05-http-route](/labs/learn-agentgateway/modules/14-kubernetes/14-05-http-route/lab/README.md)
 - Course repo: [maniak.io/labs/learn-agentgateway](/labs/learn-agentgateway/README.md)
