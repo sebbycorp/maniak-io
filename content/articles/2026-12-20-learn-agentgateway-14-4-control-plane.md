@@ -127,7 +127,7 @@ The same check is on this site: [verify.sh](/labs/learn-agentgateway/modules/14-
 - Course index: [Learn agentgateway: the full course](/articles/2026-12-15-learn-agentgateway-the-full-course/)
 - Playlist: [Learn agentgateway](https://www.youtube.com/playlist?list=PLSxdTEH2pJY4)
 - Previous: [14.3 Standalone on Kubernetes](/articles/2026-12-20-learn-agentgateway-14-3-standalone-helm/) · [video](https://youtu.be/XTm10Dwl_gA)
-- Next: 14.5 An HTTP route
+- Next: [14.5 An HTTP route](/articles/2026-12-21-learn-agentgateway-14-5-http-route/)
 - Install the control plane: [Install the control plane](https://agentgateway.dev/docs/kubernetes/latest/quickstart/install/)
 - Gateway API: [Gateway API](https://gateway-api.sigs.k8s.io/)
 - Lab: [14-04-control-plane](/labs/learn-agentgateway/modules/14-kubernetes/14-04-control-plane/lab/README.md)
