@@ -22,7 +22,7 @@ author: "Sebastian Maniak"
 
 **By Sebastian Maniak**
 
-Santa gave me a 3D printer for Christmas: a Creality K2, which now sits on the lab LAN at `172.16.10.61`. The obvious next move was to get an AI agent to run it. I'd like to ask an agent how a print is going, what the temperatures are, or what the printer did overnight, and eventually have it handle the printer for me.
+Santa gave me a Creality K2 3D printer for Christmas. The obvious next move was to get an AI agent to run it. I'd like to ask an agent how a print is going, what the temperatures are, or what the printer did overnight, and eventually have it handle the printer for me.
 
 Before any agent gets to start, pause, or cancel a print, I want it to be able to watch the printer without touching it. So the first agent we built only reads. It's named `k2`, and it should be able to answer questions about the printer while being unable to heat, move, home, or start a print. It lives on the single-node Talos cluster `goose`, next to the general agent `qwen`. The cluster runs kagent OSS v1.1.1.
 
