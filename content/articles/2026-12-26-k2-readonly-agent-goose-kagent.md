@@ -1,8 +1,8 @@
 ---
-title: "A read-only k2 agent on the goose kagent cluster"
+title: "Santa gave me a 3D printer, so we built an AI agent on kagent to run it"
 date: 2026-12-26
 draft: false
-description: "I put a kagent agent named k2 on the goose cluster so it can look at the Creality K2 on the LAN and refuse every write. The Moonraker bridge is up. The skill and plugin packages are still private, so after the second merge the agent is not Ready. The printer did not answer from my Mac, and I have no live readings from it."
+description: "Santa brought a Creality K2 for Christmas, and I want an AI agent on kagent to run it. Step one is k2, a read-only agent on the goose cluster that can look at the printer and refuse every write. The Moonraker bridge is up. The skill and plugin packages are still private, so after the second merge the agent is not Ready. The printer did not answer from my Mac, and I have no live readings from it."
 categories:
   - AI
   - Agents
@@ -22,21 +22,21 @@ author: "Sebastian Maniak"
 
 **By Sebastian Maniak**
 
-I have a Creality K2 on the lab LAN at `172.16.10.61`. I want a kagent agent that can answer questions about that printer, and I want that agent unable to heat, move, home, or start a print. The agent is named `k2`. It lives on the single-node Talos cluster `goose`, next to the general agent `qwen`. The cluster runs kagent OSS v1.1.1.
+Santa gave me a 3D printer for Christmas: a Creality K2, which now sits on the lab LAN at `172.16.10.61`. The obvious next move was to get an AI agent to run it. I'd like to ask an agent how a print is going, what the temperatures are, or what the printer did overnight, and eventually have it handle the printer for me.
 
-This post follows [goose-env](https://github.com/sebbycorp/goose-env) on `main` after [PR 33](https://github.com/sebbycorp/goose-env/pull/33) and [PR 34](https://github.com/sebbycorp/goose-env/pull/34). PR 33 merged at 2:08 PM America/Toronto on December 26, 2026. PR 34 merged at 2:38 PM America/Toronto the same day. The Kubernetes YAML below is copied from that branch. The plugin files are JSON in git, and I show the same fields as YAML. Secret values stay out of git, and they stay out of this post.
+Before any agent gets to start, pause, or cancel a print, I want it to be able to watch the printer without touching it. So the first agent we built only reads. It's named `k2`, and it should be able to answer questions about the printer while being unable to heat, move, home, or start a print. It lives on the single-node Talos cluster `goose`, next to the general agent `qwen`. The cluster runs kagent OSS v1.1.1.
 
-The printer did not answer from my Mac. I never confirmed that the cluster can reach Moonraker. The kagent UI at `http://172.16.10.54:30500` did not answer from the Mac either: no route to host. I have no screenshots, and I have no printer temperatures, job state, or firmware versions to report.
+This post follows [goose-env](https://github.com/sebbycorp/goose-env) on `main` after [PR 33](https://github.com/sebbycorp/goose-env/pull/33) and [PR 34](https://github.com/sebbycorp/goose-env/pull/34). PR 33 merged at 2:08 PM America/Toronto on December 26, 2026, and PR 34 merged at 2:38 PM America/Toronto the same day. The Kubernetes YAML below is copied from that branch. The plugin files are JSON in git, and I show the same fields as YAML. Secret values stay out of git, and they stay out of this post.
 
----
+The printer did not answer from my Mac. I never confirmed that the cluster can reach Moonraker. The kagent UI at `http://172.16.10.54:30500` did not answer from the Mac either (no route to host). So I have no screenshots, and no printer temperatures, job state, or firmware versions to report yet.
 
-## What I wanted
+## Step one: an agent that can only look
 
-Moonraker will accept a heat command, a home, a start, a pause, a cancel, a file upload, or a delete if something with the right token asks. I wanted `k2` to look at the printer and stop there.
+Moonraker will accept a heat command, a home, a start, a pause, a cancel, a file upload, or a delete if something with the right token asks. Handing an agent that kind of access to a printer Santa just dropped off felt like a bad first move, so `k2` is only allowed to look at the printer.
 
-`k2` is a kagent `Agent` in namespace `kagent`. It uses the same Harness `kagent` and the same default model as `qwen`: OpenAI `gpt-6-luna`. The system prompt tells it to load the `k2-read` skill, use the plugin tools, and refuse heat, move, home, start, pause, resume, cancel, upload, delete, and G-code. The plugin allowlist drops the write tools if the model asks anyway.
+`k2` is a kagent `Agent` in namespace `kagent`. It uses the same Harness `kagent` and the same default model as `qwen`, OpenAI `gpt-6-luna`. The system prompt tells it to load the `k2-read` skill, use the plugin tools, and refuse heat, move, home, start, pause, resume, cancel, upload, delete, and G-code. If the model asks for a write tool anyway, the plugin allowlist drops it.
 
-`qwen` stays the general agent. `k2` is only for the printer.
+`qwen` stays the general agent, and `k2` is only for the printer.
 
 This is `k8s/agents/k2.yaml` on `main`:
 
@@ -75,15 +75,13 @@ spec:
     - name: k2-mcp-raker
 ```
 
-The file comment still calls those OCI packages public. Anonymous pulls came back unauthorized.
+The file comment still calls those OCI packages public, but anonymous pulls came back unauthorized.
 
----
+## How the agent reaches the printer
 
-## The path from the agent to the printer
+The printer sits on the LAN. If Moonraker is running on this unit, it would listen at `http://172.16.10.61:7125`, and that is the URL the manifests set. I have not confirmed that the cluster can reach it.
 
-The printer sits on the LAN. If Moonraker is running on this unit, it would listen at `http://172.16.10.61:7125`. That URL is what the manifests set. I have not confirmed that the cluster can reach it.
-
-`k2` talks to an in-cluster MCP bridge. The bridge is the process that would talk to the printer.
+`k2` talks to an in-cluster MCP bridge, and the bridge is the process that would talk to the printer.
 
 ```mermaid
 flowchart LR
@@ -103,7 +101,7 @@ flowchart LR
 | `RemoteMCPServer` `mcp-raker` | `http://mcp-raker.kagent.svc.cluster.local:8080/mcp` | How kagent finds the bridge. |
 | `EgressPolicy` `k2-mcp-raker` | namespace `kagent` | Lets `k2` reach the bridge. Injects the Moonraker token. |
 
-The Moonraker bridge is `k8s/agents/mcp-raker.yaml`. The token comes from Secret `mcp-raker-auth`. CI creates that Secret if it is missing. The token value is absent from the file.
+The Moonraker bridge is `k8s/agents/mcp-raker.yaml`. The token comes from Secret `mcp-raker-auth`, which CI creates if it is missing. The token value is absent from the file.
 
 ```yaml
 # Moonraker MCP bridge for the Creality K2 at 172.16.10.61:7125.
@@ -196,7 +194,7 @@ spec:
       targetPort: mcp
 ```
 
-`MOONRAKER_ENABLE_ADMIN` is unset, so admin tools stay off. Liveness and readiness are TCP probes on 8080. Those probes check that the bridge process is listening. A Ready `mcp-raker` pod only shows that the bridge is up inside the cluster.
+`MOONRAKER_ENABLE_ADMIN` is unset, so admin tools stay off. Liveness and readiness are TCP probes on 8080 that check whether the bridge process is listening. A Ready `mcp-raker` pod only shows that the bridge is up inside the cluster.
 
 kagent finds the bridge through `k8s/agents/mcp-raker-server.yaml`. The Authorization header is a Secret reference, including the `Bearer ` prefix, from key `authorization`.
 
@@ -244,15 +242,11 @@ spec:
             key: token
 ```
 
-The plugin sends a placeholder `Authorization: Bearer kagent-credential-injected`. The egress gateway is supposed to replace that with the token from the Secret.
-
----
+The plugin sends a placeholder `Authorization: Bearer kagent-credential-injected`, and the egress gateway is supposed to replace that with the token from the Secret.
 
 ## What PR 33 put on the cluster
 
-PR 33 added the agent, the bridge, the `RemoteMCPServer`, and the egress policy. After that merge, the infra apply succeeded.
-
-The apply showed:
+PR 33 added the agent, the bridge, the `RemoteMCPServer`, and the egress policy. After that merge, the infra apply succeeded and showed:
 
 - `k2` Ready True, with the message that the ActorTemplate golden snapshot is ready
 - `mcp-raker` 1/1
@@ -260,15 +254,13 @@ The apply showed:
 - Secret `mcp-raker-auth` present
 - `qwen` still Ready
 
-There was a PodSecurity warning: the `mcp-raker` pod does not set `seccompProfile`. The namespace enforces privileged, so the pod started anyway.
+There was a PodSecurity warning because the `mcp-raker` pod does not set `seccompProfile`. The namespace enforces privileged, so the pod started anyway.
 
 Agent Ready and `RemoteMCPServer` Accepted mean kagent can talk to the in-cluster bridge. Moonraker at `172.16.10.61:7125` is a separate check. I got no Moonraker response from the Mac, and I have no confirmed cluster-to-printer check.
 
----
-
 ## What the skill tells the agent
 
-The skill is `k2-read`. The image is a `FROM scratch` copy of `SKILL.md`. After PR 34, `k2.yaml` pins:
+The skill is `k2-read`, and the image is a `FROM scratch` copy of `SKILL.md`. After PR 34, `k2.yaml` pins:
 
 ```text
 ghcr.io/sebbycorp/k2-read@sha256:12b7e7c3f126e2edbbcd05b801159e589c676b5c4602afc15f22ba47e5060afc
@@ -311,9 +303,7 @@ The printer is the Creality K2 at `172.16.10.61`. Moonraker listens at `http://1
 - Do not ask for, print, or store API keys or tokens.
 ```
 
-The skill tells the agent that stock K2 firmware is Klipper plus Moonraker. I have not confirmed the firmware on the unit at `172.16.10.61`. The skill also tells the agent to quote temperatures and job state when the tools return them. I have no such tool results from this printer.
-
----
+The skill tells the agent that stock K2 firmware is Klipper plus Moonraker, though I have not confirmed the firmware on the unit at `172.16.10.61`. It also tells the agent to quote temperatures and job state when the tools return them. I have no such tool results from this printer.
 
 ## What the plugin allows
 
@@ -323,7 +313,7 @@ The plugin image is also `FROM scratch`. It copies `plugin.json`, `mcp.json`, an
 ghcr.io/sebbycorp/k2@sha256:9381bb602ff037ff32656f29952c8eb91cea06a4d827976859725d5f3a4ca92f
 ```
 
-`plugin.json` and `mcp.json` are JSON in the repo. The same fields as YAML:
+`plugin.json` and `mcp.json` are JSON in the repo. Here are the same fields as YAML:
 
 `k8s/kagent-packages/plugins/k2/plugin.json`:
 
@@ -377,17 +367,15 @@ mcpServers:
 
 Write and admin tools stay off the list. If the model asks for `moonraker_print_start`, the plugin refuses it. The unit test `TestReadOnlyFilterAndForward` checks that against a fake HTTP server: `tools/list` keeps `moonraker_printer_info`, drops `moonraker_print_start`, and a call to the write tool comes back as read-only. I have no successful tool results from this K2.
 
----
-
 ## What PR 34 changed, and what failed
 
 PR 34 attached the skill and the plugin to `k2`, added the `k2-read` and `k2` package sources, and kept the egress policy. The manifests on `main` now point at those two digest pins.
 
-Anonymous GHCR token and manifest requests for both `ghcr.io/sebbycorp/k2-read` and `ghcr.io/sebbycorp/k2` returned `401 UNAUTHORIZED`. Signed-out GitHub package pages returned 404. The README and comments that call the packages public disagree with those pulls.
+Anonymous GHCR token and manifest requests for both `ghcr.io/sebbycorp/k2-read` and `ghcr.io/sebbycorp/k2` returned `401 UNAUTHORIZED`, and signed-out GitHub package pages returned 404. The README and comments call the packages public, which doesn't match those pulls.
 
 The publish workflow after the PR 34 merge, [run 51998310493](https://github.com/sebbycorp/goose-env/actions/runs/51998310493), failed at the step named `Require public packages`. An anonymous `docker pull` of the `k2-read` digest came back unauthorized.
 
-The infra apply after that merge, [run 51998310486](https://github.com/sebbycorp/goose-env/actions/runs/51998310486), also failed. The platform job applied the objects. `mcp-raker` rolled out. Then `kubectl wait` timed out. The log lines were:
+The infra apply after that merge, [run 51998310486](https://github.com/sebbycorp/goose-env/actions/runs/51998310486), also failed. The platform job applied the objects and `mcp-raker` rolled out, then `kubectl wait` timed out. The log lines were:
 
 ```text
 timed out waiting for the condition on agents/k2
@@ -411,35 +399,31 @@ The Status dump right after that, at 2:51 PM America/Toronto, showed:
 - Compatible True
 - Ready False, reason `ActorTemplateRetrying`, message `golden build failed (GoldenActorCrashed): could not pull image ghcr.io/sebbycorp/k2@sha256:9381bb602ff037ff32656f29952c8eb91cea06a4d827976859725d5f3a4ca92f, retry 4 at 2026-12-26T19:58:22Z`
 
-That retry time is 2:58 PM America/Toronto. I am reporting the condition as it was logged. I do not have a later Ready check.
+That retry time is 2:58 PM America/Toronto. I'm reporting the condition as it was logged, and I don't have a later Ready check.
 
-atelet logs show why the golden build crashed. The new actor template mounts both packages as skill volumes. Pulls of `ghcr.io/sebbycorp/k2` and `ghcr.io/sebbycorp/k2-read` failed with:
+The atelet logs show why the golden build crashed. The new actor template mounts both packages as skill volumes, and pulls of `ghcr.io/sebbycorp/k2` and `ghcr.io/sebbycorp/k2-read` failed with:
 
 ```text
 GET https://ghcr.io/token?scope=repository%3Asebbycorp%2Fk2%3Apull&service=ghcr.io: UNAUTHORIZED: authentication required
 ```
 
-and the same `UNAUTHORIZED` for `k2-read`. The kagent runtime image `ghcr.io/kagent-dev/kagent/golang-adk` was a cache hit. The private packages missed.
+and the same `UNAUTHORIZED` for `k2-read`. The kagent runtime image `ghcr.io/kagent-dev/kagent/golang-adk` was a cache hit, while the private packages missed.
 
-After PR 34, the bridge is still up, `qwen` is still Ready, and `k2` is not Ready. The skill and plugin never loaded on the cluster.
-
----
+After PR 34, the bridge is still up and `qwen` is still Ready, but `k2` is not Ready. The skill and plugin never loaded on the cluster.
 
 ## What I could not check
 
-The kagent UI is a NodePort on the goose node: `http://172.16.10.54:30500`. From my Mac, that URL did not answer. The error was no route to host. I have no screenshots of the agent list, the `k2` chat, or a tool call.
+The kagent UI is a NodePort on the goose node at `http://172.16.10.54:30500`. From my Mac that URL did not answer, with a no route to host error, so I have no screenshots of the agent list, the `k2` chat, or a tool call.
 
-From the Mac, Moonraker at `172.16.10.61` also did not answer. I have no `/server/info`, no `/printer/info`, no temperatures, and no job state.
+Moonraker at `172.16.10.61` also did not answer from the Mac. I have no `/server/info`, no `/printer/info`, no temperatures, and no job state.
 
-Cluster reachability from `mcp-raker` to `http://172.16.10.61:7125` was not confirmed. The apply logs never call Moonraker. TCP probes on port 8080 only show that the bridge is listening inside the cluster.
+I couldn't confirm that `mcp-raker` can reach `http://172.16.10.61:7125` from the cluster. The apply logs never call Moonraker, and the TCP probes on port 8080 only show that the bridge is listening inside the cluster.
 
-I also cannot say the agent answered a printer question. After PR 34 it is not Ready, because the cluster cannot pull the private skill and plugin images.
-
----
+I also can't say the agent answered a printer question. After PR 34 it is not Ready, because the cluster cannot pull the private skill and plugin images.
 
 ## Where this stands
 
-Git describes a read-only printer agent: prompt, skill, plugin allowlist, egress policy, and a Moonraker bridge aimed at `172.16.10.61:7125`.
+Git describes the agent for Santa's printer as read-only: the prompt, the skill, the plugin allowlist, the egress policy, and a Moonraker bridge aimed at `172.16.10.61:7125`.
 
 The cluster facts I can stand behind:
 
@@ -449,4 +433,4 @@ The cluster facts I can stand behind:
 - `qwen` stayed Ready.
 - I have no live printer readings, and no UI screenshots.
 
-The next useful step is making those two GHCR packages pullable by the cluster, then waiting for `k2` to become Ready again. After that, a Moonraker check from the cluster, and a real tool call, would tell me whether the printer is on the other side of the bridge.
+The next useful step is making those two GHCR packages pullable by the cluster, then waiting for `k2` to become Ready again. After that, a Moonraker check from the cluster and a real tool call would tell me whether the printer is on the other side of the bridge. Once `k2` can reliably watch the printer, the next stage of running it with an agent is deciding which write controls, if any, to hand over.
