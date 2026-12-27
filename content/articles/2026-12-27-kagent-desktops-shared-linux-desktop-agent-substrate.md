@@ -35,6 +35,10 @@ So I built one. It's a lab: a set of patches on top of kagent 1.1.1, plus a desk
 - The desktop's network reaches GitHub and nothing else, through an `EgressPolicy`.
 - A new desktop opens in 2 to 3 seconds. It took almost 7 before I found a slow file descriptor loop.
 
+Here it is running. I create a desktop, check that GitHub answers and example.com is blocked, open Chromium, and hand the mouse over and back. I shortened the waits.
+
+![Creating a kagent desktop, using its terminal and browser, and switching between Watching and I'm driving](/images/articles/2026-12-27-kagent-desktops-shared-linux-desktop-agent-substrate/desktop-demo.gif)
+
 ---
 
 ## How it works
